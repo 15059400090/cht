@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebGL 3D 赛车演示</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="hud">
+    <h1>极速地平线（WebGL Demo）</h1>
+    <p>W / ↑ 加速，S / ↓ 刹车，A D / ← → 转向，Space 漂移减速</p>
+    <p>速度：<span id="speed">0</span> km/h | 圈数：<span id="laps">0</span></p>
+  </div>
+  <canvas id="game"></canvas>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
